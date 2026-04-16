@@ -1,0 +1,8 @@
+
+    private static final boolean RequestRaise = true;
+	private static final boolean approveReq = true;
+	private static final boolean blockPNR = true;
+	private static final boolean makepayment = true;
+	private static final boolean paymentapprove = true;
+	private static final boolean addpassenger = true;
+	private static final boolean ticketing = true;
